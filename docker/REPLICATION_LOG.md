@@ -151,7 +151,8 @@ With `DEMO_REDETECT=1` (1901 images processed, 953 chessboards detected):
 ## How to reproduce
 
 ```
-cd /data/ecervera/OSRR/RAL/2020/repos/LRMPUT__CameraLidarCalibrator
+git clone -b osrr-replication https://github.com/OpenSourceRoboticsRepos/LRMPUT__CameraLidarCalibrator.git
+cd LRMPUT__CameraLidarCalibrator
 docker build --progress=plain -t osrr/lrmput__cameralidarcalibrator:demo .
 docker run --rm --cpus=3 --name osrr_clc -e ROS_DOMAIN_ID=284 osrr/lrmput__cameralidarcalibrator:demo
 # only one part:         ... osrr/lrmput__cameralidarcalibrator:demo /docker/run_demo.sh real|sim
